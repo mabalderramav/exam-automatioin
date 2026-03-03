@@ -1,0 +1,47 @@
+{
+  "configuration": {
+    "status": "error",
+    "name": "driver_ui_automation_Log_Config_File",
+    "packages": "net.idt.automation.driver.ui",
+    "ThresholdFilter": {
+      "level": "all"
+    },
+    "appenders": {
+      "Console": {
+        "name": "STDOUT",
+        "PatternLayout": {
+          "pattern": "%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n"
+        }
+      },
+      "RollingFile": {
+        "name": "File",
+        "fileName": "logs/driver-ui-automation.log",
+        "filePattern": "logs/driver-ui-automation-backup-%d{MM-dd-yy-HH-mm-ss}-%i.log.gz",
+        "PatternLayout": {
+          "pattern": "%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n"
+        },
+        "Policies": {
+          "SizeBasedTriggeringPolicy": {
+            "size": "10 MB"
+          }
+        },
+        "DefaultRolloverStrategy": {
+          "max": "10"
+        }
+      }
+    },
+    "loggers": {
+      "root": {
+        "level": "all",
+        "AppenderRef": [
+          {
+            "ref": "STDOUT"
+          },
+          {
+            "ref": "File"
+          }
+        ]
+      }
+    }
+  }
+}

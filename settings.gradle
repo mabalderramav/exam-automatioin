@@ -1,0 +1,4 @@
+rootProject.name = 'exam-automation'
+include 'core-utils'
+include 'core-api'
+include 'core-ui'

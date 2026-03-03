@@ -1,0 +1,45 @@
+plugins {
+    id 'java'
+}
+
+group 'com.automation.core.ui'
+version '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation project(":core-utils")
+    implementation 'org.seleniumhq.selenium:selenium-java:4.31.0'
+    implementation 'io.github.bonigarcia:webdrivermanager:6.1.0'
+    implementation 'org.apache.logging.log4j:log4j-core:2.23.0'
+    implementation 'org.apache.logging.log4j:log4j-api:2.23.0'
+    implementation 'com.googlecode.json-simple:json-simple:1.1.1'
+
+    implementation 'org.projectlombok:lombok:1.18.38'
+    compileOnly 'org.projectlombok:lombok:1.18.38'
+    annotationProcessor 'org.projectlombok:lombok:1.18.38'
+
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.10.2'
+    testImplementation 'org.junit.jupiter:junit-jupiter-params:5.10.2'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.10.2'
+    testImplementation 'org.slf4j:slf4j-simple:2.0.12'
+}
+
+test {
+    testLogging.showStandardStreams = true
+    useJUnitPlatform()
+    systemProperty 'junit.jupiter.extensions.autodetection.enabled', true
+}
+
+tasks.register('executeTest', Test) {
+    doFirst {
+        jvmArgs = ['-Dbrowser=' + browser]
+    }
+    String executionTags = System.getProperty("executionTags").toString()
+    useJUnitPlatform {
+        includeTags executionTags
+        includeEngines 'junit-jupiter'
+    }
+}

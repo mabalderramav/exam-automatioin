@@ -1,0 +1,88 @@
+{
+  "Environments": [
+    {
+      "Name": "MASTER",
+      "Portals": [
+        {
+          "Name": "",
+          "LoginUrl": "",
+          "BaseUrl": "",
+          "Users": [
+            {
+              "Type": "",
+              "Username": "",
+              "Password": ""
+            }
+          ]
+        }
+      ],
+      "Apis": [
+        {
+          "Name": "",
+          "BaseUrl": "",
+          "Versions": [
+            {
+              "Name": "",
+              "Version": ""
+            }
+          ],
+          "Authentications": [
+            {
+              "Type": "BASIC",
+              "Users": [
+                {
+                  "Type": "API-AUTO",
+                  "Username": "",
+                  "Password": "",
+                  "Token": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "QA",
+      "Portals": [
+        {
+          "Name": "FAKE-API",
+          "LoginUrl": "https://fakeapi.platzi.com/",
+          "BaseUrl": "https://fakeapi.platzi.com/",
+          "Users": [
+            {
+              "Type": "",
+              "Username": "",
+              "Password": ""
+            }
+          ]
+        }
+      ],
+      "Apis": [
+        {
+          "Name": "FAKE-API",
+          "BaseUrl": "https://api.escuelajs.co/",
+          "Versions": [
+            {
+              "Name": "API-V1",
+              "Version": "api/v1/"
+            }
+          ],
+          "Authentications": [
+            {
+              "Type": "BASIC",
+              "Users": [
+                {
+                  "Type": "API-AUTO",
+                  "Username": "",
+                  "Password": "",
+                  "Token": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

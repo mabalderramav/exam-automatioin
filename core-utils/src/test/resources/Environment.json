@@ -1,0 +1,43 @@
+{
+  "Environments": [
+    {
+      "Name": "MASTER",
+      "Portals": [
+        {
+          "Name": "CATALOG-CONSOLE",
+          "LoginUrl": "https://k2-catalog-console.k2-dev.idtm.io/login",
+          "BaseUrl": "https://k2-catalog-console.k2-dev.idtm.io/",
+          "Users": [
+            {
+              "Type": "K2-AUTO",
+              "Username": "k2-auto@idt.net",
+              "Password": "examplePassword"
+            },
+            {
+              "Type": "K2-AUTO-2",
+              "Username": "k2-auto@idt.net",
+              "Password": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "QA",
+      "Portals": [
+        {
+          "Name": "CATALOG-CONSOLE",
+          "LoginUrl": "https://k2-catalog-console.k2-stg.idtm.io/login",
+          "BaseUrl": "https://k2-catalog-console.k2-stg.idtm.io/",
+          "Users": [
+            {
+              "Type": "K2-AUTO",
+              "Username": "k2-auto@idt.net",
+              "Password": "examplePassword"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

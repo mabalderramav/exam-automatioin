@@ -1,0 +1,2 @@
+# this in order to have the downloads' folder.
+# Here all file will download (src/test/resources/downloads/).
